@@ -1,0 +1,135 @@
+# Details
+
+Date : 2024-05-24 14:28:14
+
+Directory d:\\ztAqua
+
+Total : 120 files,  38496 codes, 352 comments, 2691 blanks, all 41539 lines
+
+[Summary](results.md) / Details / [Diff Summary](diff.md) / [Diff Details](diff-details.md)
+
+## Files
+| filename | language | code | comment | blank | total |
+| :--- | :--- | ---: | ---: | ---: | ---: |
+| [.postcssrc.js](/.postcssrc.js) | JavaScript | 7 | 2 | 2 | 11 |
+| [README.md](/README.md) | Markdown | 14 | 0 | 8 | 22 |
+| [build/build.js](/build/build.js) | JavaScript | 35 | 0 | 7 | 42 |
+| [build/check-versions.js](/build/check-versions.js) | JavaScript | 45 | 0 | 10 | 55 |
+| [build/utils.js](/build/utils.js) | JavaScript | 80 | 5 | 17 | 102 |
+| [build/vue-loader.conf.js](/build/vue-loader.conf.js) | JavaScript | 21 | 0 | 2 | 23 |
+| [build/webpack.base.conf.js](/build/webpack.base.conf.js) | JavaScript | 74 | 4 | 5 | 83 |
+| [build/webpack.dev.conf.js](/build/webpack.dev.conf.js) | JavaScript | 82 | 7 | 7 | 96 |
+| [build/webpack.prod.conf.js](/build/webpack.prod.conf.js) | JavaScript | 114 | 24 | 8 | 146 |
+| [config/dev.env.js](/config/dev.env.js) | JavaScript | 6 | 0 | 2 | 8 |
+| [config/index.js](/config/index.js) | JavaScript | 29 | 25 | 16 | 70 |
+| [config/prod.env.js](/config/prod.env.js) | JavaScript | 4 | 0 | 1 | 5 |
+| [index.html](/index.html) | HTML | 40 | 1 | 4 | 45 |
+| [package-lock.json](/package-lock.json) | JSON | 14,890 | 0 | 1 | 14,891 |
+| [package.json](/package.json) | JSON | 91 | 0 | 1 | 92 |
+| [src/App.vue](/src/App.vue) | Vue | 17 | 1 | 10 | 28 |
+| [src/api/index.js](/src/api/index.js) | JavaScript | 8 | 0 | 2 | 10 |
+| [src/assets/css/color-dark.css](/src/assets/css/color-dark.css) | CSS | 28 | 0 | 0 | 28 |
+| [src/assets/css/color-dark.scss](/src/assets/css/color-dark.scss) | SCSS | 22 | 0 | 1 | 23 |
+| [src/assets/css/icon.css](/src/assets/css/icon.css) | CSS | 3 | 0 | 1 | 4 |
+| [src/assets/css/main.css](/src/assets/css/main.css) | CSS | 138 | 4 | 36 | 178 |
+| [src/assets/css/theme-green/color-green.css](/src/assets/css/theme-green/color-green.css) | CSS | 29 | 0 | 0 | 29 |
+| [src/assets/css/theme-green/index.css](/src/assets/css/theme-green/index.css) | CSS | 1 | 0 | 0 | 1 |
+| [src/assets/js/apikeys.js](/src/assets/js/apikeys.js) | JavaScript | 0 | 0 | 1 | 1 |
+| [src/components/bus.js](/src/components/bus.js) | JavaScript | 3 | 1 | 2 | 6 |
+| [src/components/common/Header.vue](/src/components/common/Header.vue) | Vue | 520 | 8 | 69 | 597 |
+| [src/components/common/Home.vue](/src/components/common/Home.vue) | Vue | 49 | 0 | 3 | 52 |
+| [src/components/common/Sidebar.vue](/src/components/common/Sidebar.vue) | Vue | 307 | 0 | 29 | 336 |
+| [src/components/common/Tags.vue](/src/components/common/Tags.vue) | Vue | 174 | 0 | 13 | 187 |
+| [src/components/common/bus.js](/src/components/common/bus.js) | JavaScript | 3 | 1 | 2 | 6 |
+| [src/components/common/directives.js](/src/components/common/directives.js) | JavaScript | 56 | 8 | 17 | 81 |
+| [src/components/common/i18n.js](/src/components/common/i18n.js) | JavaScript | 30 | 0 | 0 | 30 |
+| [src/components/page/Incidentplan.vue](/src/components/page/Incidentplan.vue) | Vue | 358 | 0 | 63 | 421 |
+| [src/components/page/LiveViewComponent.vue](/src/components/page/LiveViewComponent.vue) | Vue | 137 | 6 | 17 | 160 |
+| [src/components/page/Quality.vue](/src/components/page/Quality.vue) | Vue | 553 | 14 | 58 | 625 |
+| [src/components/page/VideoRecording.vue](/src/components/page/VideoRecording.vue) | Vue | 70 | 0 | 12 | 82 |
+| [src/components/page/ai.vue](/src/components/page/ai.vue) | Vue | 119 | 0 | 19 | 138 |
+| [src/components/page/alarm_records.vue](/src/components/page/alarm_records.vue) | Vue | 185 | 1 | 20 | 206 |
+| [src/components/page/alarmcounts.vue](/src/components/page/alarmcounts.vue) | Vue | 94 | 0 | 11 | 105 |
+| [src/components/page/base.vue](/src/components/page/base.vue) | Vue | 65 | 0 | 6 | 71 |
+| [src/components/page/breeding_plan.vue](/src/components/page/breeding_plan.vue) | Vue | 753 | 5 | 70 | 828 |
+| [src/components/page/buttoncom.vue](/src/components/page/buttoncom.vue) | Vue | 71 | 0 | 4 | 75 |
+| [src/components/page/case_based_reasoning.vue](/src/components/page/case_based_reasoning.vue) | Vue | 50 | 0 | 3 | 53 |
+| [src/components/page/chartcom.vue](/src/components/page/chartcom.vue) | Vue | 88 | 4 | 13 | 105 |
+| [src/components/page/contract.vue](/src/components/page/contract.vue) | Vue | 511 | 0 | 58 | 569 |
+| [src/components/page/culturist.vue](/src/components/page/culturist.vue) | Vue | 345 | 1 | 33 | 379 |
+| [src/components/page/customer_management.vue](/src/components/page/customer_management.vue) | Vue | 37 | 0 | 3 | 40 |
+| [src/components/page/dayplan.vue](/src/components/page/dayplan.vue) | Vue | 216 | 2 | 17 | 235 |
+| [src/components/page/deviceindex.vue](/src/components/page/deviceindex.vue) | Vue | 81 | 0 | 7 | 88 |
+| [src/components/page/devicemanagement.vue](/src/components/page/devicemanagement.vue) | Vue | 0 | 0 | 1 | 1 |
+| [src/components/page/disease_pest_monitoring.vue](/src/components/page/disease_pest_monitoring.vue) | Vue | 558 | 13 | 58 | 629 |
+| [src/components/page/drug_management.vue](/src/components/page/drug_management.vue) | Vue | 366 | 11 | 34 | 411 |
+| [src/components/page/drug_purchase.vue](/src/components/page/drug_purchase.vue) | Vue | 928 | 15 | 111 | 1,054 |
+| [src/components/page/drugtree.vue](/src/components/page/drugtree.vue) | Vue | 661 | 5 | 41 | 707 |
+| [src/components/page/email.vue](/src/components/page/email.vue) | Vue | 64 | 0 | 6 | 70 |
+| [src/components/page/environmental_forecast.vue](/src/components/page/environmental_forecast.vue) | Vue | 358 | 0 | 60 | 418 |
+| [src/components/page/expert_consultation.vue](/src/components/page/expert_consultation.vue) | Vue | 296 | 1 | 24 | 321 |
+| [src/components/page/farm.vue](/src/components/page/farm.vue) | Vue | 403 | 1 | 45 | 449 |
+| [src/components/page/feed_management.vue](/src/components/page/feed_management.vue) | Vue | 381 | 6 | 53 | 440 |
+| [src/components/page/feed_purchase.vue](/src/components/page/feed_purchase.vue) | Vue | 692 | 14 | 87 | 793 |
+| [src/components/page/feedchart.vue](/src/components/page/feedchart.vue) | Vue | 85 | 0 | 10 | 95 |
+| [src/components/page/feeder.vue](/src/components/page/feeder.vue) | Vue | 416 | 2 | 47 | 465 |
+| [src/components/page/feederitems.vue](/src/components/page/feederitems.vue) | Vue | 399 | 1 | 68 | 468 |
+| [src/components/page/feeding.vue](/src/components/page/feeding.vue) | Vue | 783 | 5 | 75 | 863 |
+| [src/components/page/feedstockchart.vue](/src/components/page/feedstockchart.vue) | Vue | 78 | 0 | 11 | 89 |
+| [src/components/page/file1.vue](/src/components/page/file1.vue) | Vue | 264 | 5 | 17 | 286 |
+| [src/components/page/file2.vue](/src/components/page/file2.vue) | Vue | 264 | 5 | 17 | 286 |
+| [src/components/page/file3.vue](/src/components/page/file3.vue) | Vue | 264 | 5 | 17 | 286 |
+| [src/components/page/file4.vue](/src/components/page/file4.vue) | Vue | 264 | 5 | 17 | 286 |
+| [src/components/page/gant.vue](/src/components/page/gant.vue) | Vue | 148 | 1 | 8 | 157 |
+| [src/components/page/harvesting.vue](/src/components/page/harvesting.vue) | Vue | 558 | 7 | 53 | 618 |
+| [src/components/page/high.vue](/src/components/page/high.vue) | Vue | 167 | 1 | 14 | 182 |
+| [src/components/page/in_out_pool.vue](/src/components/page/in_out_pool.vue) | Vue | 0 | 0 | 1 | 1 |
+| [src/components/page/login.vue](/src/components/page/login.vue) | Vue | 584 | 5 | 63 | 652 |
+| [src/components/page/lw.vue](/src/components/page/lw.vue) | Vue | 91 | 0 | 6 | 97 |
+| [src/components/page/map.vue](/src/components/page/map.vue) | Vue | 117 | 0 | 15 | 132 |
+| [src/components/page/mapindex.vue](/src/components/page/mapindex.vue) | Vue | 191 | 0 | 20 | 211 |
+| [src/components/page/medchart.vue](/src/components/page/medchart.vue) | Vue | 87 | 0 | 13 | 100 |
+| [src/components/page/medication.vue](/src/components/page/medication.vue) | Vue | 819 | 12 | 82 | 913 |
+| [src/components/page/medstock.vue](/src/components/page/medstock.vue) | Vue | 78 | 0 | 11 | 89 |
+| [src/components/page/monitoring.vue](/src/components/page/monitoring.vue) | Vue | 189 | 0 | 38 | 227 |
+| [src/components/page/myhome.vue](/src/components/page/myhome.vue) | Vue | 355 | 8 | 31 | 394 |
+| [src/components/page/mymap.vue](/src/components/page/mymap.vue) | Vue | 334 | 3 | 29 | 366 |
+| [src/components/page/operationall.vue](/src/components/page/operationall.vue) | Vue | 0 | 0 | 1 | 1 |
+| [src/components/page/orders.vue](/src/components/page/orders.vue) | Vue | 717 | 6 | 74 | 797 |
+| [src/components/page/outchart.vue](/src/components/page/outchart.vue) | Vue | 81 | 0 | 9 | 90 |
+| [src/components/page/oxychart.vue](/src/components/page/oxychart.vue) | Vue | 167 | 1 | 12 | 180 |
+| [src/components/page/oxygenmachine.vue](/src/components/page/oxygenmachine.vue) | Vue | 385 | 1 | 55 | 441 |
+| [src/components/page/oxygenmachineitems.vue](/src/components/page/oxygenmachineitems.vue) | Vue | 414 | 1 | 57 | 472 |
+| [src/components/page/page1.vue](/src/components/page/page1.vue) | Vue | 119 | 2 | 23 | 144 |
+| [src/components/page/personnel_management.vue](/src/components/page/personnel_management.vue) | Vue | 0 | 0 | 1 | 1 |
+| [src/components/page/phchart.vue](/src/components/page/phchart.vue) | Vue | 168 | 1 | 16 | 185 |
+| [src/components/page/pie.vue](/src/components/page/pie.vue) | Vue | 64 | 0 | 10 | 74 |
+| [src/components/page/plancom.vue](/src/components/page/plancom.vue) | Vue | 70 | 4 | 17 | 91 |
+| [src/components/page/pond.vue](/src/components/page/pond.vue) | Vue | 413 | 0 | 59 | 472 |
+| [src/components/page/pondindex.vue](/src/components/page/pondindex.vue) | Vue | 66 | 0 | 7 | 73 |
+| [src/components/page/sales_orders.vue](/src/components/page/sales_orders.vue) | Vue | 79 | 0 | 3 | 82 |
+| [src/components/page/sales_reports.vue](/src/components/page/sales_reports.vue) | Vue | 0 | 0 | 1 | 1 |
+| [src/components/page/seedchart.vue](/src/components/page/seedchart.vue) | Vue | 81 | 0 | 10 | 91 |
+| [src/components/page/seedling_management.vue](/src/components/page/seedling_management.vue) | Vue | 608 | 8 | 66 | 682 |
+| [src/components/page/seedling_purchase.vue](/src/components/page/seedling_purchase.vue) | Vue | 0 | 0 | 1 | 1 |
+| [src/components/page/sensor_records.vue](/src/components/page/sensor_records.vue) | Vue | 414 | 2 | 72 | 488 |
+| [src/components/page/setting.vue](/src/components/page/setting.vue) | Vue | 122 | 0 | 19 | 141 |
+| [src/components/page/summary.vue](/src/components/page/summary.vue) | Vue | 130 | 0 | 15 | 145 |
+| [src/components/page/temp.vue](/src/components/page/temp.vue) | Vue | 166 | 1 | 14 | 181 |
+| [src/components/page/train.vue](/src/components/page/train.vue) | Vue | 130 | 2 | 25 | 157 |
+| [src/components/page/training.vue](/src/components/page/training.vue) | Vue | 361 | 1 | 50 | 412 |
+| [src/components/page/water_change.vue](/src/components/page/water_change.vue) | Vue | 486 | 15 | 59 | 560 |
+| [src/components/page/waterboard.vue](/src/components/page/waterboard.vue) | Vue | 373 | 2 | 45 | 420 |
+| [src/components/page/weather.vue](/src/components/page/weather.vue) | Vue | 260 | 11 | 45 | 316 |
+| [src/components/page/website.vue](/src/components/page/website.vue) | Vue | 66 | 0 | 7 | 73 |
+| [src/components/page/zhoutao.vue](/src/components/page/zhoutao.vue) | Vue | 0 | 0 | 1 | 1 |
+| [src/components/page/zhuodu.vue](/src/components/page/zhuodu.vue) | Vue | 167 | 1 | 14 | 182 |
+| [src/components/projects.vue](/src/components/projects.vue) | Vue | 57 | 7 | 2 | 66 |
+| [src/main.js](/src/main.js) | JavaScript | 23 | 5 | 5 | 33 |
+| [src/router/index.js](/src/router/index.js) | JavaScript | 264 | 6 | 5 | 275 |
+| [src/store/index.js](/src/store/index.js) | JavaScript | 113 | 8 | 9 | 130 |
+| [src/utils/EventBus.js](/src/utils/EventBus.js) | JavaScript | 2 | 1 | 1 | 4 |
+| [src/utils/request.js](/src/utils/request.js) | JavaScript | 22 | 9 | 5 | 36 |
+| [src/vue.config.js](/src/vue.config.js) | JavaScript | 13 | 2 | 2 | 17 |
+
+[Summary](results.md) / Details / [Diff Summary](diff.md) / [Diff Details](diff-details.md)

@@ -1,0 +1,154 @@
+Date : 2024-04-06 19:32:38
+Directory : d:\ztAqua
+Total : 106 files,  32452 codes, 258 comments, 2130 blanks, all 34840 lines
+
+Languages
++------------+------------+------------+------------+------------+------------+
+| language   | files      | code       | comment    | blank      | total      |
++------------+------------+------------+------------+------------+------------+
+| Vue        |         73 |     16,278 |        151 |      1,951 |     18,380 |
+| JSON       |          2 |     14,975 |          0 |          2 |     14,977 |
+| JavaScript |         23 |        924 |        102 |        127 |      1,153 |
+| CSS        |          5 |        199 |          4 |         37 |        240 |
+| HTML       |          1 |         40 |          1 |          4 |         45 |
+| SCSS       |          1 |         22 |          0 |          1 |         23 |
+| Markdown   |          1 |         14 |          0 |          8 |         22 |
++------------+------------+------------+------------+------------+------------+
+
+Directories
++-----------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                      | files      | code       | comment    | blank      | total      |
++-----------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                         |        106 |     32,452 |        258 |      2,130 |     34,840 |
+| . (Files)                                                 |          5 |     15,036 |          3 |         16 |     15,055 |
+| build                                                     |          7 |        451 |         40 |         56 |        547 |
+| config                                                    |          3 |         39 |         25 |         19 |         83 |
+| src                                                       |         91 |     16,926 |        190 |      2,039 |     19,155 |
+| src (Files)                                               |          3 |         53 |          8 |         17 |         78 |
+| src\api                                                   |          1 |          8 |          0 |          2 |         10 |
+| src\assets                                                |          7 |        221 |          4 |         39 |        264 |
+| src\assets\css                                            |          6 |        221 |          4 |         38 |        263 |
+| src\assets\css (Files)                                    |          4 |        191 |          4 |         38 |        233 |
+| src\assets\css\theme-green                                |          2 |         30 |          0 |          0 |         30 |
+| src\assets\js                                             |          1 |          0 |          0 |          1 |          1 |
+| src\components                                            |         76 |     16,353 |        160 |      1,962 |     18,475 |
+| src\components (Files)                                    |          2 |         60 |          8 |          4 |         72 |
+| src\components\common                                     |          7 |        809 |         15 |         94 |        918 |
+| src\components\page                                       |         67 |     15,484 |        137 |      1,864 |     17,485 |
+| src\router                                                |          1 |        214 |          1 |          5 |        220 |
+| src\store                                                 |          1 |         53 |          7 |          8 |         68 |
+| src\utils                                                 |          2 |         24 |         10 |          6 |         40 |
++-----------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-----------------------------------------------------------+------------+------------+------------+------------+------------+
+| filename                                                  | language   | code       | comment    | blank      | total      |
++-----------------------------------------------------------+------------+------------+------------+------------+------------+
+| d:\ztAqua\.postcssrc.js                                   | JavaScript |          7 |          2 |          2 |         11 |
+| d:\ztAqua\README.md                                       | Markdown   |         14 |          0 |          8 |         22 |
+| d:\ztAqua\build\build.js                                  | JavaScript |         35 |          0 |          7 |         42 |
+| d:\ztAqua\build\check-versions.js                         | JavaScript |         45 |          0 |         10 |         55 |
+| d:\ztAqua\build\utils.js                                  | JavaScript |         80 |          5 |         17 |        102 |
+| d:\ztAqua\build\vue-loader.conf.js                        | JavaScript |         21 |          0 |          2 |         23 |
+| d:\ztAqua\build\webpack.base.conf.js                      | JavaScript |         74 |          4 |          5 |         83 |
+| d:\ztAqua\build\webpack.dev.conf.js                       | JavaScript |         82 |          7 |          7 |         96 |
+| d:\ztAqua\build\webpack.prod.conf.js                      | JavaScript |        114 |         24 |          8 |        146 |
+| d:\ztAqua\config\dev.env.js                               | JavaScript |          6 |          0 |          2 |          8 |
+| d:\ztAqua\config\index.js                                 | JavaScript |         29 |         25 |         16 |         70 |
+| d:\ztAqua\config\prod.env.js                              | JavaScript |          4 |          0 |          1 |          5 |
+| d:\ztAqua\index.html                                      | HTML       |         40 |          1 |          4 |         45 |
+| d:\ztAqua\package-lock.json                               | JSON       |     14,885 |          0 |          1 |     14,886 |
+| d:\ztAqua\package.json                                    | JSON       |         90 |          0 |          1 |         91 |
+| d:\ztAqua\src\App.vue                                     | Vue        |         17 |          1 |         10 |         28 |
+| d:\ztAqua\src\api\index.js                                | JavaScript |          8 |          0 |          2 |         10 |
+| d:\ztAqua\src\assets\css\color-dark.css                   | CSS        |         28 |          0 |          0 |         28 |
+| d:\ztAqua\src\assets\css\color-dark.scss                  | SCSS       |         22 |          0 |          1 |         23 |
+| d:\ztAqua\src\assets\css\icon.css                         | CSS        |          3 |          0 |          1 |          4 |
+| d:\ztAqua\src\assets\css\main.css                         | CSS        |        138 |          4 |         36 |        178 |
+| d:\ztAqua\src\assets\css\theme-green\color-green.css      | CSS        |         29 |          0 |          0 |         29 |
+| d:\ztAqua\src\assets\css\theme-green\index.css            | CSS        |          1 |          0 |          0 |          1 |
+| d:\ztAqua\src\assets\js\apikeys.js                        | JavaScript |          0 |          0 |          1 |          1 |
+| d:\ztAqua\src\components\bus.js                           | JavaScript |          3 |          1 |          2 |          6 |
+| d:\ztAqua\src\components\common\Header.vue                | Vue        |        206 |          6 |         32 |        244 |
+| d:\ztAqua\src\components\common\Home.vue                  | Vue        |         49 |          0 |          3 |         52 |
+| d:\ztAqua\src\components\common\Sidebar.vue               | Vue        |        291 |          0 |         27 |        318 |
+| d:\ztAqua\src\components\common\Tags.vue                  | Vue        |        174 |          0 |         13 |        187 |
+| d:\ztAqua\src\components\common\bus.js                    | JavaScript |          3 |          1 |          2 |          6 |
+| d:\ztAqua\src\components\common\directives.js             | JavaScript |         56 |          8 |         17 |         81 |
+| d:\ztAqua\src\components\common\i18n.js                   | JavaScript |         30 |          0 |          0 |         30 |
+| d:\ztAqua\src\components\page\LiveViewComponent.vue       | Vue        |        132 |          6 |         18 |        156 |
+| d:\ztAqua\src\components\page\Quality.vue                 | Vue        |        407 |          0 |         49 |        456 |
+| d:\ztAqua\src\components\page\VideoRecording.vue          | Vue        |         70 |          0 |         12 |         82 |
+| d:\ztAqua\src\components\page\alarm_records.vue           | Vue        |        163 |          1 |         27 |        191 |
+| d:\ztAqua\src\components\page\base.vue                    | Vue        |         65 |          0 |          6 |         71 |
+| d:\ztAqua\src\components\page\breeding_plan.vue           | Vue        |        435 |          0 |         38 |        473 |
+| d:\ztAqua\src\components\page\buttoncom.vue               | Vue        |         71 |          0 |          4 |         75 |
+| d:\ztAqua\src\components\page\case_based_reasoning.vue    | Vue        |         42 |          0 |          3 |         45 |
+| d:\ztAqua\src\components\page\chartcom.vue                | Vue        |         88 |          4 |         13 |        105 |
+| d:\ztAqua\src\components\page\contract.vue                | Vue        |        379 |          0 |         46 |        425 |
+| d:\ztAqua\src\components\page\culturist.vue               | Vue        |        294 |          1 |         25 |        320 |
+| d:\ztAqua\src\components\page\customer_management.vue     | Vue        |         37 |          0 |          3 |         40 |
+| d:\ztAqua\src\components\page\deviceindex.vue             | Vue        |         81 |          0 |          7 |         88 |
+| d:\ztAqua\src\components\page\devicemanagement.vue        | Vue        |          0 |          0 |          1 |          1 |
+| d:\ztAqua\src\components\page\disease_pest_monitoring.vue | Vue        |         94 |          5 |          9 |        108 |
+| d:\ztAqua\src\components\page\drug_management.vue         | Vue        |        362 |          0 |         31 |        393 |
+| d:\ztAqua\src\components\page\drug_purchase.vue           | Vue        |        650 |         12 |         82 |        744 |
+| d:\ztAqua\src\components\page\email.vue                   | Vue        |         64 |          0 |          6 |         70 |
+| d:\ztAqua\src\components\page\environmental_forecast.vue  | Vue        |        350 |          0 |         60 |        410 |
+| d:\ztAqua\src\components\page\expert_consultation.vue     | Vue        |        163 |          1 |         19 |        183 |
+| d:\ztAqua\src\components\page\farm.vue                    | Vue        |        354 |          1 |         45 |        400 |
+| d:\ztAqua\src\components\page\feed_management.vue         | Vue        |        369 |          0 |         49 |        418 |
+| d:\ztAqua\src\components\page\feed_purchase.vue           | Vue        |        656 |         12 |         85 |        753 |
+| d:\ztAqua\src\components\page\feedchart.vue               | Vue        |         79 |          0 |         12 |         91 |
+| d:\ztAqua\src\components\page\feeder.vue                  | Vue        |        373 |          2 |         44 |        419 |
+| d:\ztAqua\src\components\page\feederitems.vue             | Vue        |        331 |          1 |         50 |        382 |
+| d:\ztAqua\src\components\page\feeding.vue                 | Vue        |        623 |          7 |         71 |        701 |
+| d:\ztAqua\src\components\page\file1.vue                   | Vue        |        254 |          5 |         17 |        276 |
+| d:\ztAqua\src\components\page\gant.vue                    | Vue        |        148 |          1 |          8 |        157 |
+| d:\ztAqua\src\components\page\harvesting.vue              | Vue        |        481 |          0 |         40 |        521 |
+| d:\ztAqua\src\components\page\high.vue                    | Vue        |        167 |          1 |         14 |        182 |
+| d:\ztAqua\src\components\page\in_out_pool.vue             | Vue        |        349 |          1 |         55 |        405 |
+| d:\ztAqua\src\components\page\login.vue                   | Vue        |        558 |          5 |         63 |        626 |
+| d:\ztAqua\src\components\page\map.vue                     | Vue        |        117 |          0 |         15 |        132 |
+| d:\ztAqua\src\components\page\mapindex.vue                | Vue        |        157 |          0 |         17 |        174 |
+| d:\ztAqua\src\components\page\medication.vue              | Vue        |        526 |          5 |         52 |        583 |
+| d:\ztAqua\src\components\page\monitoring.vue              | Vue        |        189 |          0 |         38 |        227 |
+| d:\ztAqua\src\components\page\myhome.vue                  | Vue        |        355 |          8 |         31 |        394 |
+| d:\ztAqua\src\components\page\mymap.vue                   | Vue        |        334 |          3 |         29 |        366 |
+| d:\ztAqua\src\components\page\operationall.vue            | Vue        |          0 |          0 |          1 |          1 |
+| d:\ztAqua\src\components\page\orders.vue                  | Vue        |        643 |          6 |         76 |        725 |
+| d:\ztAqua\src\components\page\outchart.vue                | Vue        |         68 |          0 |          9 |         77 |
+| d:\ztAqua\src\components\page\oxychart.vue                | Vue        |        167 |          1 |         12 |        180 |
+| d:\ztAqua\src\components\page\oxygenmachine.vue           | Vue        |        340 |          2 |         47 |        389 |
+| d:\ztAqua\src\components\page\oxygenmachineitems.vue      | Vue        |        327 |          1 |         47 |        375 |
+| d:\ztAqua\src\components\page\page1.vue                   | Vue        |        109 |          2 |         15 |        126 |
+| d:\ztAqua\src\components\page\personnel_management.vue    | Vue        |          0 |          0 |          1 |          1 |
+| d:\ztAqua\src\components\page\phchart.vue                 | Vue        |        168 |          1 |         16 |        185 |
+| d:\ztAqua\src\components\page\pie.vue                     | Vue        |         72 |          0 |          8 |         80 |
+| d:\ztAqua\src\components\page\pond.vue                    | Vue        |        370 |          0 |         53 |        423 |
+| d:\ztAqua\src\components\page\pondindex.vue               | Vue        |         66 |          0 |          7 |         73 |
+| d:\ztAqua\src\components\page\sales_orders.vue            | Vue        |         79 |          0 |          3 |         82 |
+| d:\ztAqua\src\components\page\sales_reports.vue           | Vue        |          0 |          0 |          1 |          1 |
+| d:\ztAqua\src\components\page\seedchart.vue               | Vue        |         79 |          0 |         12 |         91 |
+| d:\ztAqua\src\components\page\seedling_management.vue     | Vue        |        469 |          7 |         73 |        549 |
+| d:\ztAqua\src\components\page\seedling_purchase.vue       | Vue        |          0 |          0 |          1 |          1 |
+| d:\ztAqua\src\components\page\sensor_records.vue          | Vue        |        414 |          2 |         72 |        488 |
+| d:\ztAqua\src\components\page\summary.vue                 | Vue        |         87 |          0 |         11 |         98 |
+| d:\ztAqua\src\components\page\temp.vue                    | Vue        |        166 |          1 |         14 |        181 |
+| d:\ztAqua\src\components\page\train.vue                   | Vue        |        146 |          2 |         17 |        165 |
+| d:\ztAqua\src\components\page\training.vue                | Vue        |        315 |          1 |         45 |        361 |
+| d:\ztAqua\src\components\page\water_change.vue            | Vue        |        432 |          5 |         47 |        484 |
+| d:\ztAqua\src\components\page\waterboard.vue              | Vue        |        147 |         12 |         18 |        177 |
+| d:\ztAqua\src\components\page\weather.vue                 | Vue        |        221 |         11 |         42 |        274 |
+| d:\ztAqua\src\components\page\website.vue                 | Vue        |         65 |          0 |          7 |         72 |
+| d:\ztAqua\src\components\page\zhoutao.vue                 | Vue        |          0 |          0 |          1 |          1 |
+| d:\ztAqua\src\components\page\zhuodu.vue                  | Vue        |        167 |          1 |         14 |        182 |
+| d:\ztAqua\src\components\projects.vue                     | Vue        |         57 |          7 |          2 |         66 |
+| d:\ztAqua\src\main.js                                     | JavaScript |         23 |          5 |          5 |         33 |
+| d:\ztAqua\src\router\index.js                             | JavaScript |        214 |          1 |          5 |        220 |
+| d:\ztAqua\src\store\index.js                              | JavaScript |         53 |          7 |          8 |         68 |
+| d:\ztAqua\src\utils\EventBus.js                           | JavaScript |          2 |          1 |          1 |          4 |
+| d:\ztAqua\src\utils\request.js                            | JavaScript |         22 |          9 |          5 |         36 |
+| d:\ztAqua\src\vue.config.js                               | JavaScript |         13 |          2 |          2 |         17 |
+| Total                                                     |            |     32,452 |        258 |      2,130 |     34,840 |
++-----------------------------------------------------------+------------+------------+------------+------------+------------+

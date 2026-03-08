@@ -1,0 +1,49 @@
+Date : 2024-04-18 23:41:44
+Directory : d:\ztAqua
+Total : 19 files,  293 codes, 17 comments, -5 blanks, all 305 lines
+
+Languages
++------------+------------+------------+------------+------------+------------+
+| language   | files      | code       | comment    | blank      | total      |
++------------+------------+------------+------------+------------+------------+
+| Vue        |         18 |        273 |         17 |         -5 |        285 |
+| JavaScript |          1 |         20 |          0 |          0 |         20 |
++------------+------------+------------+------------+------------+------------+
+
+Directories
++------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                 | files      | code       | comment    | blank      | total      |
++------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                    |         19 |        293 |         17 |         -5 |        305 |
+| src                                                  |         19 |        293 |         17 |         -5 |        305 |
+| src\components                                       |         18 |        273 |         17 |         -5 |        285 |
+| src\components\common                                |          1 |          0 |          0 |         -1 |         -1 |
+| src\components\page                                  |         17 |        273 |         17 |         -4 |        286 |
+| src\router                                           |          1 |         20 |          0 |          0 |         20 |
++------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++------------------------------------------------------+------------+------------+------------+------------+------------+
+| filename                                             | language   | code       | comment    | blank      | total      |
++------------------------------------------------------+------------+------------+------------+------------+------------+
+| d:\ztAqua\src\components\common\Header.vue           | Vue        |          0 |          0 |         -1 |         -1 |
+| d:\ztAqua\src\components\page\Quality.vue            | Vue        |         50 |         14 |        -12 |         52 |
+| d:\ztAqua\src\components\page\breeding_plan.vue      | Vue        |          3 |          0 |          4 |          7 |
+| d:\ztAqua\src\components\page\contract.vue           | Vue        |         35 |          0 |          5 |         40 |
+| d:\ztAqua\src\components\page\culturist.vue          | Vue        |         14 |          0 |          0 |         14 |
+| d:\ztAqua\src\components\page\drug_purchase.vue      | Vue        |         35 |          2 |          3 |         40 |
+| d:\ztAqua\src\components\page\farm.vue               | Vue        |         14 |          0 |          1 |         15 |
+| d:\ztAqua\src\components\page\feed_purchase.vue      | Vue        |         37 |          2 |          0 |         39 |
+| d:\ztAqua\src\components\page\feeder.vue             | Vue        |         43 |          0 |          3 |         46 |
+| d:\ztAqua\src\components\page\feederitems.vue        | Vue        |         68 |          0 |         18 |         86 |
+| d:\ztAqua\src\components\page\feeding.vue            | Vue        |         38 |          0 |         -4 |         34 |
+| d:\ztAqua\src\components\page\harvesting.vue         | Vue        |         10 |          0 |          0 |         10 |
+| d:\ztAqua\src\components\page\in_out_pool.vue        | Vue        |       -349 |         -1 |        -54 |       -404 |
+| d:\ztAqua\src\components\page\medication.vue         | Vue        |        141 |          1 |         12 |        154 |
+| d:\ztAqua\src\components\page\oxygenmachine.vue      | Vue        |         45 |         -1 |          8 |         52 |
+| d:\ztAqua\src\components\page\oxygenmachineitems.vue | Vue        |         87 |          0 |         10 |         97 |
+| d:\ztAqua\src\components\page\training.vue           | Vue        |          1 |          0 |          2 |          3 |
+| d:\ztAqua\src\components\page\weather.vue            | Vue        |          1 |          0 |          0 |          1 |
+| d:\ztAqua\src\router\index.js                        | JavaScript |         20 |          0 |          0 |         20 |
+| Total                                                |            |        293 |         17 |         -5 |        305 |
++------------------------------------------------------+------------+------------+------------+------------+------------+
